@@ -52,17 +52,23 @@ To add options to a chart you can do the following :
 //call the api to set the options
 elements.chart.setOptions(options);
 ```
-If you need to use callback functions as a part of your options parameters. You can use the following method:
+If you need to use callback functions as a part of your options object. You can modify use the following method:
 ```javascript
-//passing in an options parameter with a callback functionality to update the tooltips:
+//because Servoy sanitizes functions from server side, we cannot use callback functions like normal:
+instead of passing in a normal function like below:
+var label_callback = function (tooltip,data) { return ' $'+data.datasets[0].data[tooltipItem.index]; }
+
+// you will need to use a custom object for callbacks:
+label_callback = {
+isFunction: true,
+params: ['tooltipItem', 'data'],
+expression: "return ' $'+data.datasets[0].data[tooltipItem.index];"
+}
+
 var options = {
 		tooltips: {
 			callbacks: {
-				label: {
-					isFunction: true,
-					params: ['tooltipItem', 'data'],
-					expression: "return ' $'+data.datasets[0].data[tooltipItem.index];"
-				}
+				label: label_callback 
 			}
 		}
 	}
