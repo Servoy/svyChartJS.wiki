@@ -12,7 +12,7 @@ First add the component to a form by dragging it into the form using the Palette
 
 If using a custom dataset (non-foundset) you can setup a simple pie chart by doing the following :
 ```javascript
-//your data node object, which requires a type and the data.
+//your data node object which requires a type and the data.
 var data = {
 		type: 'pie',
 		data: {
@@ -50,7 +50,7 @@ Setup the chart's data. (This will automatically initialize and draw the chart)
 
 Type | Name | Summary | Required
 --- | --- | --- | ---
-Object| data | options object | Required
+Object| data | options object { type : String, data : Object } | Required
 
 ### setOptions
 Setup the chart's options. (This will automatically refresh the chart if it already exists)
