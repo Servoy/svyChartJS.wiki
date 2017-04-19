@@ -14,22 +14,22 @@ If using a custom dataset (non-foundset) you can setup a simple pie chart by doi
 ```javascript
 //your data node object which requires a type and the data.
 var data = {
-		type: 'pie',
-		data: {
-			labels: ["Red",
-			"Green",
-			"Yellow"],
-			datasets: [{
-				data: [300, 50, 100],
-				backgroundColor: ["#F7464A",
-				"#46BFBD",
-				"#FDB45C"],
-				hoverBackgroundColor: ["#FF5A5E",
-				"#5AD3D1",
-				"#FFC870"]
-			}]
-		}
+	type: 'pie',
+	data: {
+		labels: ["Red",
+		"Green",
+		"Yellow"],
+	datasets: [{
+		data: [300, 50, 100],
+		backgroundColor: ["#F7464A",
+		"#46BFBD",
+		"#FDB45C"],
+		hoverBackgroundColor: ["#FF5A5E",
+		"#5AD3D1",
+		"#FFC870"]
+		}]
 	}
+}
 
 //initialize the chart by using setData
 elements.chart.setData(data);
@@ -38,17 +38,17 @@ elements.chart.setData(data);
 To add options to a chart you can do the following :
 ```javascript
 // the options object
-	var options = {
-			responsive: false,
-			scales: {
-				xAxes: [{
-					stacked: true
-				}],
-				yAxes: [{
-					stacked: true
-				}]
-			}
-		}
+var options = {
+	responsive: false,
+	scales: {
+		xAxes: [{
+			stacked: true
+			}],
+		yAxes: [{
+			stacked: true
+			}]
+	}
+}
 //call the api to set the options
 elements.chart.setOptions(options);
 ```
@@ -69,12 +69,12 @@ label_callback = {
 }
 
 var options = {
-		tooltips: {
-			callbacks: {
-				label: label_callback 
-			}
+	tooltips: {
+		callbacks: {
+			label: label_callback 
 		}
 	}
+}
 //call the api to set the options
 elements.chart.setOptions(options);
 ```
