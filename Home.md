@@ -50,7 +50,7 @@ Setup the chart's data. (This will automatically initialize and draw the chart)
 
 Type | Name | Summary | Required
 --- | --- | --- | ---
-Object| data | options object { type : String, data : Object } | Required
+Object| data | options object which requires both a type and data key { type : String, data : Object } | Required
 
 ### setOptions
 Setup the chart's options. (This will automatically refresh the chart if it already exists)
