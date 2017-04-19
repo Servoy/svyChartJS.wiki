@@ -41,12 +41,8 @@ To add options to a chart you can do the following :
 var options = {
 	responsive: false,
 	scales: {
-		xAxes: [{
-			stacked: true
-			}],
-		yAxes: [{
-			stacked: true
-			}]
+		xAxes: [{stacked: true}],
+		yAxes: [{stacked: true}]
 	}
 }
 //call the api to set the options
@@ -70,8 +66,7 @@ label_callback = {
 
 var options = {
 	tooltips: {
-		callbacks: {
-			label: label_callback 
+		callbacks: {label: label_callback 
 		}
 	}
 }
