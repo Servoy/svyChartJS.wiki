@@ -35,6 +35,40 @@ var data = {
 elements.chart.setData(data);
 ```
 
+To add options to a chart you can do the following :
+```javascript
+// the options object
+	var options = {
+			responsive: false,
+			scales: {
+				xAxes: [{
+					stacked: true
+				}],
+				yAxes: [{
+					stacked: true
+				}]
+			}
+		}
+//call the api to set the options
+elements.chart.setOptions(options);
+```
+If you need to use callback functions as a part of your options parameters. You can use the following method:
+```javascript
+//passing in an options parameter with a callback functionality to update the tooltips:
+var options = {
+		tooltips: {
+			callbacks: {
+				label: {
+					isFunction: true,
+					params: ['tooltipItem', 'data'],
+					expression: "return ' $'+data.datasets[0].data[tooltipItem.index];"
+				}
+			}
+		}
+	}
+//call the api to set the options
+elements.chart.setOptions(options);
+```
 # API Documentation 
 
 ## Method Summary
