@@ -16,8 +16,9 @@ First add the component to a form by dragging it into the form using the Palette
 
 ## Method Summary
 ### drawChart
-**Params**
 Force the chart to (re)Draw.
+
+
 
 ## Component Properties
 
