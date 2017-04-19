@@ -14,6 +14,11 @@ First add the component to a form by dragging it into the form using the Palette
 
 # API Documentation 
 
+## Method Summary
+### drawChart
+**Params**
+Force the chart to (re)Draw.
+
 ## Component Properties
 
 Type | Name | Summary | Required
