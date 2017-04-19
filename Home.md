@@ -10,17 +10,30 @@ If you would like to see the component in an example install the included soluti
 # Example Usage
 First add the component to a form by dragging it into the form using the Palette Wizard.  It should be under ChartJS (chart).
 
-
-
 # API Documentation 
 
 ## Method Summary
 ### drawChart
-Force the chart to (re)Draw.
+Force the chart to (re)Draw if for some reason it has not.
 
 ### refreshChart
-Refreshes the chart if options have changed (chart type not included).  This does not re-draw the chart if data has been updated.
+Force the chart to update if it's options were changed.
 
+### setData
+Setup the chart's data. (This will automatically redraw the chart)
+**Params**
+
+Type | Name | Summary | Required
+--- | --- | --- | ---
+Object| data | options object | Required
+
+### setOptions
+Setup the chart's options. (This will automatically refresh the chart if it already exists)
+**Params**
+
+Type | Name | Summary | Required
+--- | --- | --- | ---
+Object| option | options object | Required
 
 
 ## Component Properties
