@@ -12,7 +12,7 @@ First add the component to a form by dragging it into the form using the Palette
 
 If using a custom dataset (non-foundset) you can setup a simple pie chart by doing the following :
 ```javascript
-//your data node object which requires a type and the data.
+//Your data node object which requires a type and the data.
 var data = {
 	type: 'pie',
 	data: {
@@ -31,13 +31,13 @@ var data = {
 	}
 }
 
-//initialize the chart by using setData
+//Initialize the chart by using setData
 elements.chart.setData(data);
 ```
 
 To add options to a chart you can do the following :
 ```javascript
-// the options object
+//The options object
 var options = {
 	responsive: false,
 	scales: {
@@ -50,13 +50,13 @@ elements.chart.setOptions(options);
 ```
 If you need to use callback functions as a part of your options object. You can modify use the following method:
 ```javascript
-//because Servoy sanitizes functions from server side, we cannot use callback functions like normal:
-//instead of passing in a normal function like below:
+//As Servoy sanitizes functions from server side we are not able to use callback functions like normal:
+//Instead of passing in a normal function like below:
 var label_callback = function (tooltip,data) {
 return ' $'+data.datasets[0].data[tooltipItem.index]; }
 
-// you will need to use a custom object for callbacks functionality to work:
-//all functions require an isFunction, params, and expression key/value pair
+//You will need to use a custom object for callbacks functionality to work:
+//All functions require an isFunction(set to true), params(your parameters), and expression key/value pair
 
 label_callback = {
       isFunction: true,
