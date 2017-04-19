@@ -18,6 +18,9 @@ First add the component to a form by dragging it into the form using the Palette
 ### drawChart
 Force the chart to (re)Draw.
 
+### refreshChart
+Refreshes the chart if options have changed (chart type not included).  This does not re-draw the chart if data has been updated.
+
 
 
 ## Component Properties
