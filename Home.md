@@ -10,7 +10,7 @@ If you would like to see the component in an example install the included soluti
 # Example Usage
 First add the component to a form by dragging it into the form using the Palette Wizard.  It should be under ChartJS (chart).
 
-If using a custom dataset (non-foundset) you can setup a simple pie chart by doing the following :
+If using a custom dataset (non-foundset) you can setup a simple pie chart by doing the following 👍 
 ```javascript
 //Your data node object which requires a type and the data.
 var data = {
@@ -73,6 +73,8 @@ var options = {
 //call the api to set the options
 elements.chart.setOptions(options);
 ```
+For additional options and documentation please refer to the official ChartJS [docs](http://www.chartjs.org/docs/) 
+
 # API Documentation 
 
 ## Method Summary
