@@ -22,3 +22,8 @@ Object | foundset | Using the foundset's data for chart | Optional
 String | LegendLabel | Show a default title of chart | Optional
 Array<String> | backgroundColor | An array of colors to use for displaying the background of each series | Optional
 String | borderColor | Color to use for displaying the chart's border | Optional
+String | borderWidth | Border width of an data value | Optional
+String | hoverBackgroundColor | Background color of hovered selection | Optional
+String | hoverBorderColor | Border color of hovered selection | Optional
+String | hoverBorderWidth | Border width of an data value of hovered selection | Optional
+String | styleClass | Style class of the component's wrapper | Optional
