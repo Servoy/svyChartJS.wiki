@@ -1,1 +1,24 @@
 Welcome to the svyChartJS wiki!
+
+This wiki provides comprehensive documentation for using the **svyChartJS** web-component, which allows you to display a chart utlizing the Chart.JS library within Servoy's NGClient.
+
+# Getting Started
+First import the component using one of the release [binaries](https://github.com/Servoy/svyChartJS/releases) or via Servoy's Web Package Manager.
+
+If you would like to see the component in an example install the included solution, [svyChartJSExample.servoy](https://github.com/Servoy/svyChartJS/releases).
+
+# Example Usage
+First add the component to a form by dragging it into the form using the Palette Wizard.  It should be under ChartJS (chart).
+
+
+
+# API Documentation 
+
+## Component Properties
+
+Type | Name | Summary | Required
+--- |--- | --- | ---
+Object | foundset | Using the foundset's data for chart | Optional
+String | LegendLabel | Show a default title of chart | Optional
+Array<String> | backgroundColor | An array of colors to use for displaying the background of each series | Optional
+String | borderColor | Color to use for displaying the chart's border | Optional
