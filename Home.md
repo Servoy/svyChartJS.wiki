@@ -86,6 +86,7 @@ Force the chart to update if it's options were changed.
 
 ### setData
 Setup the chart's data. (This will automatically initialize and draw the chart)
+
 **Params**
 
 Type | Name | Summary | Required
@@ -94,6 +95,7 @@ Object| data | options object which requires both a type and data key value { ty
 
 ### setOptions
 Setup the chart's options. (This will automatically refresh the chart if it already exists)
+
 **Params**
 
 Type | Name | Summary | Required
