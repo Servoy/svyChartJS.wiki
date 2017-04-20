@@ -51,7 +51,7 @@ var options = {
 elements.chart.setOptions(options);
 ```
 # Chart Customization
-The ChartJS library has great potential for customization.  By passing in customized options or using additional plugins.  We will try and support some of these options on a case by case basis.  Please post an issue for any feature requests which are relevant.
+The ChartJS library has great potential for customization.  By passing in your own modified options or by using additional plugins.  We will try and support some of these options on a case by case basis.  Please post an issue for any feature requests which are relevant.
 
 If you need to use callback functions as a part of your options object. You can modify use the following method:
 ```javascript
