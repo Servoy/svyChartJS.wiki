@@ -53,7 +53,8 @@ elements.chart.setOptions(options);
 # Chart Customization
 The ChartJS library has great potential for customization.  By passing in your own modified options or by using additional plugins.  We will try and support some of these options on a case by case basis.  Please post an issue for any feature requests which are relevant.
 
-If you need to use callback functions as a part of your options object. You can modify use the following method:
+## Option callbacks
+If you need to use callback functions as a part of your options object. You can modify or use the following method:
 ```javascript
 //As Servoy sanitizes functions from server side we are not able to use callback functions like normal:
 //Instead of passing in a normal function like below:
