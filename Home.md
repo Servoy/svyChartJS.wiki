@@ -112,7 +112,7 @@ Object| option | options object | Required
 
 | Event | Params | Return       | Description
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
-| onClick | event:JSEvent | dataset_index, index, label, value  | Fired when clicking on a point |
+| onClick | event:JSEvent | dataset_index (if using multiple datasets), index, label, value  | Fired when clicking on a point |
 
 ## Component Properties
 
