@@ -108,6 +108,11 @@ Type | Name | Summary | Required
 --- | --- | --- | ---
 Object| option | options object | Required
 
+### Events
+
+| Event | Params | Return       | Description
+| :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
+| onClick | event:JSEvent | dataset_index, index, label, value  | Fired when clicking on a point |
 
 ## Component Properties
 
