@@ -84,6 +84,9 @@ For additional options and documentation please refer to the official ChartJS [d
 # API Documentation 
 
 ## Method Summary
+### generateLegend
+Returns a custom html stringed version of the legend. 
+
 ### drawChart
 Force the chart to (re)Draw if for some reason it has not.
 
