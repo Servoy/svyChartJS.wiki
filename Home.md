@@ -103,7 +103,7 @@ Type | Name | Summary | Required
 Object| data | options object which requires both a type and data key value { type : String, data : Object } | Required
 
 ### setPlugin
-Register a plugin. (This will method must be called prior to drawing the chart)
+Register a plugin. (This method must be called prior to drawing the chart)
 
 **Params**
 
