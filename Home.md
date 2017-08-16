@@ -111,6 +111,8 @@ Type | Name | Summary | Required
 --- | --- | --- | ---
 Object| plugin | plugin object | Required
 
+An example of a chart plugin object can be found [here](https://github.com/Servoy/svyChartJS/blob/master/svyChartUtils/chartPlugins.js).
+
 
 ### setOptions
 Setup the chart's options. (This will automatically refresh the chart if it already exists)
