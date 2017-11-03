@@ -82,7 +82,7 @@ elements.chart.setOptions(options);
 For additional options and documentation please refer to the official ChartJS [docs](http://www.chartjs.org/docs/). 
 
 ## Using with responsive forms
-When using the component with responsive forms we need to add some additional CSS styling to the component.  In particular the height property must be greater than 0.
+When using the component with responsive forms we need to add some additional CSS styling to the component.  In particular the **height** property must be greater than zero.
 
 
 # API Documentation 
