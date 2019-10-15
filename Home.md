@@ -45,11 +45,12 @@ var options = {
 	scales: {
 		xAxes: [{stacked: true}],
 		yAxes: [{stacked: true}]
-	}
+	},
+        //disable labels plugin for pie chart
+        plugins: {
+        outlabels:false
+        }
 }
-
-//disable labels plugin for pie chart
-options.plugins.outlabels = false;
 
 //call the api to set the options
 elements.chart.setOptions(options);
