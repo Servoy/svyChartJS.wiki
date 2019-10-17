@@ -1,7 +1,3 @@
-# Preview
-![label](https://user-images.githubusercontent.com/7150474/66974989-98a62f80-f062-11e9-90cc-4bb315923937.png)
-
-
 # Example Usage
 ```javascript
 var data = {
@@ -58,3 +54,26 @@ options.plugins.outlabels = {
 }
 ```
 ![props](https://user-images.githubusercontent.com/7150474/66974960-82986f00-f062-11e9-8931-a461992e9e93.png)
+
+## Text Options
+
+Label's content can be controlled by changing the text option's value. Labels can be displayed on multiple lines by using the newline character (\n) between each line.
+
+The space between each line can be adjusted using the font.lineHeight option.
+
+Following scopes will be replaced automatically:
+
+    %l: will be replaced by Label of the data
+    %p: will be replaced by Percent of the data
+    %v: will be replaced by Value of the data
+    \n: will be replaced by New Line
+
+```javascript
+//Example
+options.plugins.outlabels: {
+    text: '%l PER => %p \n VAL => %v'
+}
+```
+
+![label](https://user-images.githubusercontent.com/7150474/66974989-98a62f80-f062-11e9-90cc-4bb315923937.png)
+
