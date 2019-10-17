@@ -24,14 +24,15 @@ var data = {
 	}
 }
 
-var options = { 
-plugins : { outlabels :  {
-    display: true,
-    padding: 17,   
-    text: "%l (%p)",
-    textAlign: "center"
-}
-}
+var options = {
+	plugins: {
+	  outlabels: {
+		display: true,
+		padding: 17,
+		text: "%l (%p)",
+		textAlign: "center"
+		}
+	}
 }
 
 //Initialize the chart by using setData
