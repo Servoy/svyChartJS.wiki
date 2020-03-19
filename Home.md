@@ -139,7 +139,7 @@ Clears the chart.
 | Event | Params | Return       | Description
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
 | onClick | | dataset_index (if using multiple datasets), index, label, value, event  | Fired when clicking on a point |
-| onChartDrawn | | | Fired the chart is rendered |
+| onChartDrawn | | | Fired when the chart is rendered |
 
 ## Component Properties
 
