@@ -131,11 +131,15 @@ Type | Name | Summary | Required
 --- | --- | --- | ---
 Object| option | options object | Required
 
+### clearChart
+Clears the chart.
+
 ### Events
 
 | Event | Params | Return       | Description
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
-| onClick | event:JSEvent | dataset_index (if using multiple datasets), index, label, value  | Fired when clicking on a point |
+| onClick | | dataset_index (if using multiple datasets), index, label, value, event  | Fired when clicking on a point |
+| onChartDrawn | | | Fired the chart is rendered |
 
 ## Component Properties
 
