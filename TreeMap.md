@@ -10,11 +10,11 @@ var bgExpression =  "if(ctx.dataset.data[ctx.dataIndex])";
 		data: {			
 			datasets: [{
 				label: 'Basic treemap',
-	            tree: [6,6,5,4,3,2,2,1],
-	            fontColor: '#000',
-	            fontFamily: 'serif',
-	            fontSize: 12,
-	            fontStyle: 'normal',
+	                        tree: [6,6,5,4,3,2,2,1],
+	                        fontColor: '#000',
+	                        fontFamily: 'serif',
+	                        fontSize: 12,
+	                        fontStyle: 'normal',
 				backgroundColor: {
 					isFunction: true,
 					params: ['ctx'],
