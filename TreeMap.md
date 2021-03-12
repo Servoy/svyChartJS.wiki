@@ -2,10 +2,7 @@
 ```javascript
 var data = {
 		type: 'treemap',
-		data: {
-			labels: ["Red",
-			"Green",
-			"Yellow"],
+		data: {			
 			datasets: [{
 				label: 'Basic treemap',
 	            tree: [6,6,5,4,3,2,2,1],
@@ -45,3 +42,5 @@ var data = {
 elements.chart.setData(data);
 elements.chart.setOptions(options);
 ```
+
+## Options
