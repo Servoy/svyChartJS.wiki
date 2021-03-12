@@ -18,29 +18,9 @@ var data = {
 			}]
 		}
 	}
-
-	var options = {
-		legend: {
-			display: false
-		},
-		title: {
-			display: true,
-			text: 'Treemap Chart'
-		},
-		tooltips: {
-			callbacks: {
-				label: {
-					isFunction: true,
-					params: ['tooltipItem', 'data'],
-					expression: "return data.datasets[0].data[tooltipItem.index]['s'];"
-				}
-			}
-		}
-	}
 	
 //Initialize the chart by using setData
 elements.chart.setData(data);
-elements.chart.setOptions(options);
 ```
 
 ## Options
