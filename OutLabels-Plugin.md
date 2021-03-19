@@ -77,3 +77,4 @@ options.plugins.outlabels: {
 
 ![label](https://user-images.githubusercontent.com/7150474/66974989-98a62f80-f062-11e9-90cc-4bb315923937.png)
 
+*Note that this plugin will not work when used along side data labels plugin (Use one or the other)
