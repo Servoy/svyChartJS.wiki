@@ -67,7 +67,7 @@ return ' $'+data.datasets[0].data[tooltipItem.index]; }
 
 //You will need to use a custom object for callbacks functionality to work:
 //All functions require an isFunction(set to true), params(your parameters), and expression key/value pair
-
+//Note that the expression can become invalid if params are undefined.  Make sure to use if conditionals to check.
 label_callback = {
       isFunction: true,
       params: ['tooltipItem', 'data'],
