@@ -43,8 +43,8 @@ To add options to a chart you can do the following :
 var options = {
 	responsive: false,
 	scales: {
-		xAxes: [{stacked: true}],
-		yAxes: [{stacked: true}]
+		x: {stacked: true},
+		y: {stacked: true}
 	}
 }
 
@@ -83,7 +83,7 @@ var options = {
 //call the api to set the options
 elements.chart.setOptions(options);
 ```
-For additional options and documentation please refer to the official ChartJS [docs](https://www.chartjs.org/docs/2.9.4/). 
+For additional options and documentation please refer to the official ChartJS [docs](https://www.chartjs.org/docs/4.4.2/). 
 
 ## Using with responsive forms
 When using the component with responsive forms we need to add some additional CSS styling to the component.  In particular the **height** property must be greater than zero.
