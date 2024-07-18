@@ -62,11 +62,6 @@ If you need to use callback functions as a part of your options object. You can 
 ```javascript
 //As Servoy sanitizes functions from server side we are not able to use callback functions like normal:
 //Instead of passing in a normal function like below:
-var label_callback = function (tooltip,data) {
-return ' $'+data.datasets[0].data[tooltipItem.index]; }
-
-//As Servoy sanitizes functions from server side we are not able to use callback functions like normal:
-//Instead of passing in a normal function like below:
 var label_callback = function (context) {
 	return ' $' + context.dataset.data[context.dataIndex];
 }
