@@ -55,7 +55,7 @@ elements.chart.setOptions(options);
 The ChartJS library has great potential for customization.  By passing in your own modified options or by using additional plugins.  We will try and support some of these options on a case by case basis.  Please post an issue for any feature requests which are relevant.
 
 # Support for Outlabels plugin
-https://piechart-outlabels.netlify.com/formatting
+https://piechart-outlabels.netlify.app/formatting
 
 ## Option callbacks
 If you need to use callback functions as a part of your options object. You can use the following method to do so:
