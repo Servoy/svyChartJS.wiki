@@ -65,18 +65,21 @@ If you need to use callback functions as a part of your options object. You can 
 var label_callback = function (tooltip,data) {
 return ' $'+data.datasets[0].data[tooltipItem.index]; }
 
-//You will need to use a custom object for callbacks functionality to work:
-//All functions require an isFunction(set to true), params(your parameters), and expression key/value pair
-//Note that the expression can become invalid if params are undefined.  Make sure to use if conditionals to check.
-label_callback = {
-      isFunction: true,
-      params: ['tooltipItem', 'data'],
-      expression: "return ' $'+data.datasets[0].data[tooltipItem.index];"
+//As Servoy sanitizes functions from server side we are not able to use callback functions like normal:
+//Instead of passing in a normal function like below:
+var label_callback = function (context) {
+	return ' $' + context.dataset.data[context.dataIndex];
 }
 
+//You will need to generate a browser function, for this you need to use clientutils.generateBrowserFunction and pass the function as a string.
+var label_callback = clientutils.generateBrowserFunction("function(context) { return ' $'+context.dataset.data[context.dataIndex] }");
+
 var options = {
-	tooltips: {
-		callbacks: {label: label_callback 
+	plugins: {
+		tooltip: {
+			callbacks: {
+				label: label_callback
+			}
 		}
 	}
 }
